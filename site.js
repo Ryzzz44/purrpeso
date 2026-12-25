@@ -4,7 +4,7 @@
   const $ = (id) => document.getElementById(id);
   const put = (key, text) => all(`[data-${key}]`).forEach((e) => { e.textContent = text; });
 
-  // The newest version. The HTML already holds version 1.0, so the button also works
+  // The newest version. The HTML already holds version 1.1, so the button also works
   // when GitHub doesn't answer. An older app then offers the update by itself.
   let newestFile = document.querySelector('[data-sha]').textContent;
   const show = (r) => {
