@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>PurrPeso for Android</title>
 <meta name="claude:search" content="Download page for PurrPeso, a free budget tracker for Android with Lumi the cat. Lumi walks through a painted island scene, and below are a trailer, a tour of what he does, what is new, install steps, a check for the downloaded file, a feedback form and common questions. Works like an app store listing.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src https://api.github.com https://docs.google.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A free budget tracker for Android. Write down what you spend, and Lumi the cat helps you keep the rest.">
@@ -180,15 +180,47 @@
 
 <section class="feedback" id="feedback" aria-labelledby="feedback-title" data-feedback hidden>
   <div class="wrap">
-    <img src="img/lumi-listen.webp" alt="Lumi listens with a paw at his ear" width="668" height="696" loading="lazy">
-    <div>
-      <h2 id="feedback-title">How is it going with Lumi?</h2>
-      <p>PurrPeso is made by one person, so every answer helps decide what comes next. Tap the stars to begin.</p>
-      <div class="stars" id="stars" role="group" aria-label="Your rating"></div>
-      <p>Then a short survey opens in Google Forms:</p>
-      <ul><li>What do you like?</li><li>What is broken or confusing?</li><li>Which feature do you want next?</li><li>Which phone do you use?</li></ul>
-      <p class="fine" id="feedback-note" role="status">It takes about two minutes. Only the maker of PurrPeso sees your answers. Please don't write account numbers or passwords.</p>
-    </div>
+    <div class="ear"><h2 id="feedback-title">How is it going with Lumi?</h2>
+      <p>PurrPeso is made by one person, so every answer helps decide what comes next.</p>
+      <img id="survey-lumi" src="img/lumi-listen.webp" alt="" width="668" height="696" loading="lazy"></div>
+    <form class="letter" id="survey" novalidate>
+      <div class="paws" id="paws" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.500" ry="4.500"/><ellipse cx="4.800" cy="11" rx="2.200" ry="2.900"/><ellipse cx="9.300" cy="6" rx="2.200" ry="3"/><ellipse cx="14.700" cy="6" rx="2.200" ry="3"/><ellipse cx="19.200" cy="11" rx="2.200" ry="2.900"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.500" ry="4.500"/><ellipse cx="4.800" cy="11" rx="2.200" ry="2.900"/><ellipse cx="9.300" cy="6" rx="2.200" ry="3"/><ellipse cx="14.700" cy="6" rx="2.200" ry="3"/><ellipse cx="19.200" cy="11" rx="2.200" ry="2.900"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.500" ry="4.500"/><ellipse cx="4.800" cy="11" rx="2.200" ry="2.900"/><ellipse cx="9.300" cy="6" rx="2.200" ry="3"/><ellipse cx="14.700" cy="6" rx="2.200" ry="3"/><ellipse cx="19.200" cy="11" rx="2.200" ry="2.900"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.500" ry="4.500"/><ellipse cx="4.800" cy="11" rx="2.200" ry="2.900"/><ellipse cx="9.300" cy="6" rx="2.200" ry="3"/><ellipse cx="14.700" cy="6" rx="2.200" ry="3"/><ellipse cx="19.200" cy="11" rx="2.200" ry="2.900"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.500" ry="4.500"/><ellipse cx="4.800" cy="11" rx="2.200" ry="2.900"/><ellipse cx="9.300" cy="6" rx="2.200" ry="3"/><ellipse cx="14.700" cy="6" rx="2.200" ry="3"/><ellipse cx="19.200" cy="11" rx="2.200" ry="2.900"/></svg></div>
+      <p class="count" id="count" tabindex="-1"></p>
+      <div class="sheets">
+        <div class="sheet" data-lumi="listen">
+          <fieldset class="q"><legend>How do you like PurrPeso?</legend><div class="stars" id="stars"><label><input type="radio" name="stars" value="1" aria-label="1 star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.800 2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400-4.700-4.500 6.400-.8z"/></svg></label><label><input type="radio" name="stars" value="2" aria-label="2 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.800 2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400-4.700-4.500 6.400-.8z"/></svg></label><label><input type="radio" name="stars" value="3" aria-label="3 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.800 2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400-4.700-4.500 6.400-.8z"/></svg></label><label><input type="radio" name="stars" value="4" aria-label="4 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.800 2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400-4.700-4.500 6.400-.8z"/></svg></label><label><input type="radio" name="stars" value="5" aria-label="5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.800 2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400-4.700-4.500 6.400-.8z"/></svg></label></div></fieldset>
+          <fieldset class="q"><legend>How long have you used it?</legend><div class="chips"><label class="chip"><input type="radio" name="used" value="I only installed it"><span>I only installed it</span></label><label class="chip"><input type="radio" name="used" value="A few days"><span>A few days</span></label><label class="chip"><input type="radio" name="used" value="One to four weeks"><span>One to four weeks</span></label><label class="chip"><input type="radio" name="used" value="More than a month"><span>More than a month</span></label></div></fieldset>
+          <fieldset class="q"><legend>How easy was it to download and install?</legend><div class="scale"><span class="end">Very hard</span><label class="num"><input type="radio" name="install" value="1"><span>1</span></label><label class="num"><input type="radio" name="install" value="2"><span>2</span></label><label class="num"><input type="radio" name="install" value="3"><span>3</span></label><label class="num"><input type="radio" name="install" value="4"><span>4</span></label><label class="num"><input type="radio" name="install" value="5"><span>5</span></label><span class="end">Very easy</span></div></fieldset>
+        </div>
+        <div class="sheet" data-lumi="jar" hidden>
+          <h3>What you use</h3>
+          <fieldset class="q"><legend>Which parts do you use?</legend><p class="hint">Choose all that fit.</p><div class="chips"><label class="chip"><input type="checkbox" name="parts" value="Writing down expenses"><span>Writing down expenses</span></label><label class="chip"><input type="checkbox" name="parts" value="Accounts and balances"><span>Accounts and balances</span></label><label class="chip"><input type="checkbox" name="parts" value="Budgets and limits"><span>Budgets and limits</span></label><label class="chip"><input type="checkbox" name="parts" value="Baon planner"><span>Baon planner</span></label><label class="chip"><input type="checkbox" name="parts" value="Ipon jars"><span>Ipon jars</span></label><label class="chip"><input type="checkbox" name="parts" value="Repeating bills"><span>Repeating bills</span></label><label class="chip"><input type="checkbox" name="parts" value="Can I buy this?"><span>Can I buy this?</span></label><label class="chip"><input type="checkbox" name="parts" value="Receipt scan"><span>Receipt scan</span></label><label class="chip"><input type="checkbox" name="parts" value="Chat with Lumi"><span>Chat with Lumi</span></label><label class="chip"><input type="checkbox" name="parts" value="Monthly recap"><span>Monthly recap</span></label><label class="chip"><input type="checkbox" name="parts" value="Lumi's room and rewards"><span>Lumi's room and rewards</span></label><label class="chip"><input type="checkbox" name="parts" value="Online backup"><span>Online backup</span></label><label class="chip"><input type="checkbox" name="parts" value="App lock (PIN or fingerprint)"><span>App lock (PIN or fingerprint)</span></label><label class="chip"><input type="checkbox" name="parts" value="__other_option__"><span>Something else</span></label><input class="line other" type="text" name="parts.other" maxlength="200" aria-label="Something else" placeholder="Tell him what" hidden></div></fieldset>
+          <label class="q"><b>What do you like most?</b><textarea name="like" rows="3" maxlength="2000"></textarea></label>
+        </div>
+        <div class="sheet" data-lumi="think" hidden>
+          <h3>Problems</h3>
+          <fieldset class="q"><legend>Did something go wrong?</legend><div class="chips"><label class="chip"><input type="radio" name="wrong" value="No, everything worked"><span>No, everything worked</span></label><label class="chip"><input type="radio" name="wrong" value="Yes, something small"><span>Yes, something small</span></label><label class="chip"><input type="radio" name="wrong" value="Yes, I couldn't go on"><span>Yes, I couldn't go on</span></label></div></fieldset>
+          <label class="q"><b>What is broken or confusing?</b><span class="hint">What did you tap, what did you expect, and what happened instead?</span><textarea name="broken" rows="3" maxlength="2000"></textarea></label>
+        </div>
+        <div class="sheet" data-lumi="bell" hidden>
+          <h3>What comes next</h3>
+          <fieldset class="q"><legend>Which of these ideas would you use?</legend><p class="hint">These are only ideas. Choose up to three.</p><div class="chips"><label class="chip"><input type="checkbox" name="ideas" value="Utang tracker (who owes whom)"><span>Utang tracker (who owes whom)</span></label><label class="chip"><input type="checkbox" name="ideas" value="Splitting a bill with friends"><span>Splitting a bill with friends</span></label><label class="chip"><input type="checkbox" name="ideas" value="The app in Filipino"><span>The app in Filipino</span></label><label class="chip"><input type="checkbox" name="ideas" value="More outfits and furniture for Lumi"><span>More outfits and furniture for Lumi</span></label><label class="chip"><input type="checkbox" name="ideas" value="More charts"><span>More charts</span></label><label class="chip"><input type="checkbox" name="ideas" value="__other_option__"><span>Something else</span></label><input class="line other" type="text" name="ideas.other" maxlength="200" aria-label="Something else" placeholder="Tell him what" hidden></div></fieldset>
+          <label class="q"><b>Which feature do you want next?</b><textarea name="next" rows="3" maxlength="2000"></textarea></label>
+          <fieldset class="q"><legend>Would you recommend PurrPeso to a friend?</legend><div class="scale ten"><span class="end">No</span><label class="num"><input type="radio" name="friend" value="0"><span>0</span></label><label class="num"><input type="radio" name="friend" value="1"><span>1</span></label><label class="num"><input type="radio" name="friend" value="2"><span>2</span></label><label class="num"><input type="radio" name="friend" value="3"><span>3</span></label><label class="num"><input type="radio" name="friend" value="4"><span>4</span></label><label class="num"><input type="radio" name="friend" value="5"><span>5</span></label><label class="num"><input type="radio" name="friend" value="6"><span>6</span></label><label class="num"><input type="radio" name="friend" value="7"><span>7</span></label><label class="num"><input type="radio" name="friend" value="8"><span>8</span></label><label class="num"><input type="radio" name="friend" value="9"><span>9</span></label><label class="num"><input type="radio" name="friend" value="10"><span>10</span></label><span class="end">Definitely</span></div></fieldset>
+        </div>
+        <div class="sheet" data-lumi="show" hidden>
+          <h3>Your phone</h3>
+          <label class="q"><b>Which phone do you use?</b><input class="line" type="text" name="phone" maxlength="200" placeholder="For example: Samsung Galaxy A15"></label>
+          <label class="q"><b>Which Android version does it have?</b><input class="line" type="text" name="android" maxlength="200" placeholder="In Settings, About phone"></label>
+          <label class="q"><b>Which PurrPeso version do you have?</b><input class="line" type="text" name="version" maxlength="200" placeholder="For example: 1.0"></label>
+          <label class="q"><b>Anything else you want to say?</b><textarea name="more" rows="3" maxlength="2000"></textarea></label>
+        </div>
+      </div>
+      <p class="oops" id="oops" role="alert"></p>
+      <div class="turn"><button type="button" class="back" id="back" hidden>Back</button><button type="submit" class="download" id="next">Next</button></div>
+      <p class="fine">About three minutes, and only the stars are required. Your answers go to a Google Form that only the maker of PurrPeso reads. Please don't write names, account numbers or passwords.</p>
+    </form>
+    <div class="letter thanks" id="thanks" tabindex="-1" hidden><h3>Thank you!</h3><p>Your answers are on their way to the maker of PurrPeso. Lumi says meow.</p></div>
   </div>
 </section>
 
@@ -201,7 +233,7 @@
       <details><summary>How do I get updates?</summary><p>PurrPeso tells you when a new version is ready. Press <b>Update</b> in the app, and Android asks you to confirm. Your records stay.</p></details>
       <details><summary>Does it connect to my bank or GCash?</summary><p>No. You type the amounts in yourself. PurrPeso can't see or move your real money.</p></details>
       <details><summary>What if I lose my phone?</summary><p>Turn on the online backup in the app before that happens. Without it, your records are only on your phone, and nobody can bring them back.</p></details>
-      <details><summary>Does this page track me?</summary><p>No. It has no ads, no cookies and no trackers. It only asks GitHub, where the app is stored, which version is the newest.</p></details>
+      <details><summary>Does this page track me?</summary><p>No. It has no ads, no cookies and no trackers. It only asks GitHub, where the app is stored, which version is the newest. If you send the survey, your answers go to Google Forms.</p></details>
       <details><summary>Is there an iPhone version?</summary><p>No, PurrPeso is only for Android 8 or newer.</p></details>
     </div>
   </div>
@@ -238,5 +270,6 @@
 <script src="gsap.min.js"></script>
 <script src="ScrollTrigger.min.js"></script>
 <script src="site.js"></script>
+<script src="survey.js"></script>
 </body>
 </html>

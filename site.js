@@ -1,8 +1,5 @@
 {
   const REPO = 'Ryzzz44/purrpeso';
-  // The survey: the address of the Google Form, and the entry number of its star question.
-  // While it is empty, the section and its link stay hidden on the real page.
-  const SURVEY = { form: '', stars: '' };
   const all = (q) => document.querySelectorAll(q);
   const $ = (id) => document.getElementById(id);
   const put = (key, text) => all(`[data-${key}]`).forEach((e) => { e.textContent = text; });
@@ -81,35 +78,6 @@
     copy.addEventListener('click', () => navigator.clipboard.writeText(newestFile).then(() => { copy.textContent = 'Copied'; }, () => { copy.textContent = 'Select the text and copy it'; }));
   }
 
-  // The survey opens with the tapped stars already filled in.
-  const isPreview = !location.hostname.endsWith('.github.io');
-  if (SURVEY.form || isPreview) {
-    all('[data-feedback]').forEach((e) => { e.hidden = false; });
-    const links = [1, 2, 3, 4, 5].map((n) => {
-      const a = document.createElement('a');
-      a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.800 2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400-4.700-4.500 6.400-.8z"/></svg>';
-      a.setAttribute('aria-label', n === 1 ? '1 star' : `${n} stars`);
-      a.rel = 'noopener noreferrer';
-      if (SURVEY.form) { a.target = '_blank'; a.href = `${SURVEY.form}?usp=pp_url&${SURVEY.stars}=${n}`; } else a.href = '#feedback';
-      return a;
-    });
-    $('stars').append(...links);
-    let rated = 0;
-    const light = (n) => links.forEach((a, i) => a.classList.toggle('lit', i < n));
-    links.forEach((a, i) => {
-      a.addEventListener('pointerenter', () => light(i + 1));
-      a.addEventListener('focus', () => light(i + 1));
-      a.addEventListener('click', (e) => {
-        rated = i + 1;
-        light(rated);
-        if (SURVEY.form) $('feedback-note').textContent = 'Thank you! The survey opened in a new tab.';
-        else { e.preventDefault(); $('feedback-note').textContent = 'This is a preview. The survey opens here once its form is connected.'; }
-      });
-    });
-    $('stars').addEventListener('pointerleave', () => light(rated));
-    $('stars').addEventListener('focusout', () => light(rated));
-  }
-
   // What Lumi does: one at a time, picked with his pictures
   const isCalm = matchMedia('(prefers-reduced-motion: reduce)');
   const dos = [...all('.do')], tabs = [...all('[role=tab]')];
@@ -144,13 +112,13 @@
   all('.trailer,.helps,.night').forEach((e) => close.observe(e));
   new IntersectionObserver(([e]) => { if (!e.isIntersecting) video.pause(); }).observe(video);
 
-  // The bar at the bottom is there while no other Download button is
+  // The bar at the bottom is there while no other Download button or the survey is
   const visible = new Set(), dock = $('dock');
   const buttons = new IntersectionObserver((list) => {
     list.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
     dock.classList.toggle('up', !visible.size); dock.inert = visible.size > 0;
   });
-  all('main .download').forEach((b) => buttons.observe(b));
+  all('main .download, .letter').forEach((b) => buttons.observe(b));
 
   // Lumi walks: 24 pictures for one step of all four paws. The grass goes back exactly as fast as his paws.
   const hero = $('top'), lumi = $('lumi'), pause = $('pause');
