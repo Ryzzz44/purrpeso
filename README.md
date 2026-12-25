@@ -40,7 +40,7 @@
 
 Money disappears when nobody writes it down. PurrPeso makes that quick, and Lumi keeps you company while you do it.
 
-| | |
+| Feature | What it does for you |
 | :-- | :-- |
 | **Accounts** | Cash, e-wallets, banks, credit cards and loans on one page, with your net worth. You type the amounts in yourself. |
 | **Can I buy this?** | Type a price. Lumi checks it against your limits, your bills and what is left this month. |
