@@ -2,8 +2,23 @@
 {
   // The form's address without /viewform, and the number of each question in it.
   // While the address is empty, the section stays hidden on the real page.
-  const FORM = '';
-  const ENTRY = {};
+  const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdqB8e98Snli7KIXpEoWVa6jGaJYxTWaZZjR9xr-1WxtqMy2g';
+  const ENTRY = {
+    stars: 'entry.860068839',
+    used: 'entry.1490657078',
+    install: 'entry.1460260588',
+    parts: 'entry.50658611',
+    like: 'entry.2095346934',
+    wrong: 'entry.1818736883',
+    broken: 'entry.370366725',
+    ideas: 'entry.930273948',
+    next: 'entry.1058661705',
+    friend: 'entry.1981265054',
+    phone: 'entry.1887248428',
+    android: 'entry.96397227',
+    version: 'entry.961501629',
+    more: 'entry.1191426642',
+  };
   const PAGES = '0,1,2,3,4';
 
   const $ = (id) => document.getElementById(id);
