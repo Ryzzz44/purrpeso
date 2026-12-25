@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PurrPeso for Android</title>
+<meta name="claude:search" content="Download page for PurrPeso, a free budget tracker for Android with Lumi the cat. Lumi walks through a painted island scene, and below are a trailer, a tour of what he does, what is new, install steps, a check for the downloaded file, a feedback form and common questions. Works like an app store listing.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free budget tracker for Android. Write down what you spend, and Lumi the cat helps you keep the rest.">
+<meta name="theme-color" content="#0e87ae">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PurrPeso, a budget tracker with a cat">
+<meta property="og:description" content="Free for Android. Write down what you spend, and Lumi the cat helps you keep the rest.">
+<meta property="og:url" content="https://ryzzz44.github.io/purrpeso/">
+<meta property="og:image" content="https://ryzzz44.github.io/purrpeso/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/mali_bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="inapp" id="inapp" hidden>
+  <p>Downloads often fail inside this app. Open the page in Chrome first.</p>
+  <a id="inapp-open" href="#">Open in Chrome</a>
+</div>
+
+<main>
+<section class="hero" id="top">
+  <div class="clouds" aria-hidden="true"></div>
+  <div class="land" aria-hidden="true"></div>
+  <header class="bar">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="40" height="40">PurrPeso</a>
+    <nav><a href="#lumi-helps">What Lumi does</a><a href="#install">How to install</a><a href="#feedback" data-feedback hidden>Feedback</a><a href="#questions">Questions</a></nav>
+  </header>
+  <div class="title">
+    <h1>Small steps, big&nbsp;savings</h1>
+    <p class="lead">A free budget tracker for your Android phone, with a cat who remembers where your money went.</p>
+    <div class="get">
+      <a class="download" data-download href="https://github.com/Ryzzz44/purrpeso/releases/download/v1.0/PurrPeso-1.0.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 5-5m-5 5-5-5M4 20h16"/></svg><span>Download for Android</span></a>
+      <a class="watch" id="watch" href="#trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.500z"/></svg><span>Watch the trailer</span></a>
+    </div>
+    <p class="note" data-note role="status">Version <span data-version>1.0</span>, <span data-size>42&nbsp;MB</span>, no ads</p>
+  </div>
+  <div class="grass" aria-hidden="true"></div>
+  <button class="lumi" id="lumi" type="button" aria-label="Lumi the cat. Tap to make him jump and meow."><img src="img/lumi-walk-1.webp" alt="" width="480" height="384" fetchpriority="high"><canvas width="480" height="384" hidden></canvas></button>
+  <div class="scan">
+    <img src="img/qr.svg" alt="QR code that opens this page" width="96" height="96">
+    <p>On a computer? Scan this with your phone, then download there.</p>
+  </div>
+  <button class="pause" id="pause" type="button" hidden>Pause</button>
+</section>
+
+<section class="trailer" id="trailer" aria-labelledby="trailer-title">
+  <div class="scenery" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="trailer-title">See Lumi at work</h2>
+    <div class="screen"><video id="video" controls playsinline preload="none" poster="img/trailer.webp" width="1280" height="720" aria-label="PurrPeso trailer, 27 seconds, with music"><source src="media/trailer.mp4" type="video/mp4"></video></div>
+    <p>27 seconds, with music. It uses about 4&nbsp;MB, and only loads when you press play.</p>
+  </div>
+</section>
+
+<section class="helps" id="lumi-helps" aria-labelledby="helps-title">
+  <div class="scenery" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="helps-title">What Lumi does for you</h2>
+    <div class="dos" id="dos">
+    <article class="do" id="do-1">
+      <div class="says"><h3>Write it down in seconds</h3><p>Tap the plus, type the amount, done. Lumi adds it to your day and keeps your streak going.</p></div>
+      <img class="cat" src="img/do-show.webp" alt="" width="826" height="630" loading="lazy">
+      <div class="phone"><img src="img/screen-home.webp" alt="PurrPeso's home page with the total balance, shortcuts, coming bills and a streak of 9 days" width="640" height="1385" loading="lazy"></div>
+    </article>
+    <article class="do" id="do-2">
+      <div class="says"><h3>Ask before you buy</h3><p>Type a price, and Lumi looks at your money, your limits and your coming bills before he answers.</p></div>
+      <img class="cat" src="img/do-think.webp" alt="" width="826" height="630" loading="lazy">
+      <div class="phone"><img src="img/screen-buy.webp" alt="Can I buy this? Lumi answers yes for a price of 500 pesos" width="640" height="1385" loading="lazy"></div>
+    </article>
+    <article class="do" id="do-3">
+      <div class="says"><h3>All your money in one place</h3><p>Cash, e-wallets, banks, credit cards and loans, each with its own balance. You type the amounts in yourself.</p></div>
+      <img class="cat" src="img/do-coin.webp" alt="" width="826" height="630" loading="lazy">
+      <div class="phone"><img src="img/screen-accounts.webp" alt="Accounts page with cash, GCash, BPI and UnionBank" width="640" height="1385" loading="lazy"></div>
+    </article>
+    <article class="do" id="do-4">
+      <div class="says"><h3>Bills add themselves</h3><p>Tell him once about your load, internet or subscriptions. He adds each one on its day, and keeps its money apart when you ask if you can buy something.</p></div>
+      <img class="cat" src="img/do-bell.webp" alt="" width="826" height="630" loading="lazy">
+      <div class="phone"><img src="img/screen-bills.webp" alt="Repeating bills: Netflix, load and internet with their next dates" width="640" height="1385" loading="lazy"></div>
+    </article>
+    <article class="do" id="do-5">
+      <div class="says"><h3>Fill jars, furnish his room</h3><p>Put money aside in ipon jars. Full jars and long streaks bring Lumi a sofa, a banig or a parol.</p></div>
+      <img class="cat" src="img/do-jar.webp" alt="" width="826" height="630" loading="lazy">
+      <div class="phone"><img src="img/screen-room.webp" alt="Lumi's room with a parol, a banig, a sofa and a bookshelf" width="640" height="1385" loading="lazy"></div>
+    </article>
+    <article class="do" id="do-6">
+      <div class="says"><h3>A postcard for every month</h3><p>At the end of a month, walk through it with Lumi. He sends you a postcard with how it went.</p></div>
+      <img class="cat" src="img/do-cheer.webp" alt="" width="826" height="630" loading="lazy">
+      <div class="phone"><img src="img/screen-recap.webp" alt="Lumi's monthly recap with a postcard for December" width="640" height="1385" loading="lazy"></div>
+    </article>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="What Lumi does" hidden><button type="button" role="tab" id="tab-1" aria-controls="do-1" aria-label="Write it down in seconds"><img src="img/do-show.webp" alt="" width="826" height="630" loading="lazy"></button><button type="button" role="tab" id="tab-2" aria-controls="do-2" aria-label="Ask before you buy"><img src="img/do-think.webp" alt="" width="826" height="630" loading="lazy"></button><button type="button" role="tab" id="tab-3" aria-controls="do-3" aria-label="All your money in one place"><img src="img/do-coin.webp" alt="" width="826" height="630" loading="lazy"></button><button type="button" role="tab" id="tab-4" aria-controls="do-4" aria-label="Bills add themselves"><img src="img/do-bell.webp" alt="" width="826" height="630" loading="lazy"></button><button type="button" role="tab" id="tab-5" aria-controls="do-5" aria-label="Fill jars, furnish his room"><img src="img/do-jar.webp" alt="" width="826" height="630" loading="lazy"></button><button type="button" role="tab" id="tab-6" aria-controls="do-6" aria-label="A postcard for every month"><img src="img/do-cheer.webp" alt="" width="826" height="630" loading="lazy"></button></div>
+    <p class="fine">Example records. All names and amounts are made up.</p>
+  </div>
+</section>
+
+<section class="listing" aria-labelledby="listing-title">
+  <div class="wrap">
+    <div class="store">
+      <img class="icon" src="img/icon.png" alt="PurrPeso's icon, Lumi's face" width="112" height="112">
+      <div><h2 id="listing-title">PurrPeso</h2><p>by Ryzzz44</p></div>
+      <dl>
+        <div><dt>Version</dt><dd data-version>1.0</dd></div>
+        <div><dt>Size</dt><dd data-size>42&nbsp;MB</dd></div>
+        <div><dt>Needs</dt><dd>Android 8+</dd></div>
+        <div><dt>Price</dt><dd>Free, no ads</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap two">
+    <div>
+      <h2>About this app</h2>
+      <p>Money disappears when nobody writes it down. PurrPeso makes that quick, and Lumi keeps you company while you do it.</p>
+      <ul class="can">
+        <li><b>Baon planner.</b> Enter your allowance, and see how much you can spend each day until the next one.</li>
+        <li><b>Ipon jars.</b> Put money aside for a goal, and watch the jar fill up.</li>
+        <li><b>Limits and reminders.</b> Lumi tells you when a limit gets close or a bill is due.</li>
+        <li><b>Receipt scan and chat.</b> Take a photo of a receipt, or just tell Lumi what you bought. Both use Google's AI and need an account.</li>
+        <li><b>Private by default.</b> Your records stay encrypted on your phone. You can lock the app with a PIN or your fingerprint, and turn on an online backup if you want one.</li>
+      </ul>
+    </div>
+    <div class="new">
+      <h2>What's new</h2>
+      <p class="when">Version <span data-version>1.0</span>, <span data-date>December 25, 2026</span></p>
+      <ul id="news">
+        <li>Lumi has his own room! Your streak and full ipon jars bring him furniture, from a parol to a sofa. Touch things to see what he says.</li>
+        <li>PurrPeso now has versions. When a new one is ready, you can read what's new and update in the app.</li>
+        <li>A baon that comes on the 31st stays on the 31st, also after a short month.</li>
+        <li>The search finds words with ñ and other marks, however you type them. "Pina" finds "Piña".</li>
+        <li>The month filter in History has every month with records.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>How to install</h2>
+      <p>PurrPeso isn't on the Play Store, so Android asks a few extra questions the first time. The words differ a little from phone to phone.</p></div>
+      <img src="img/lumi-down.webp" alt="" width="662" height="675" loading="lazy">
+    </div>
+    <ol>
+      <li>
+        <div class="sys sheet" aria-hidden="true"><b>File might be harmful</b><span>Do you want to download PurrPeso.apk anyway?</span><i>Cancel</i><i class="on">Download anyway</i></div>
+        <h3>Download the app</h3><p>Tap the Download button. If your browser asks, choose <b>Download anyway</b>. When it's done, tap <b>Open</b>.</p>
+      </li>
+      <li>
+        <div class="sys toggle" aria-hidden="true"><b>Install unknown apps</b><span>Chrome</span><span class="row">Allow from this source<u></u></span></div>
+        <h3>Allow your browser</h3><p>Tap <b>Settings</b> and turn on <b>Allow from this source</b>. Then go back. You can turn it off again later.</p>
+      </li>
+      <li>
+        <div class="sys" aria-hidden="true"><b class="app"><img src="img/icon.png" alt="" width="28" height="28">PurrPeso</b><span>Do you want to install this app?</span><i>Cancel</i><i class="on">Install</i></div>
+        <h3>Install and open</h3><p>Tap <b>Install</b>, then <b>Open</b>. If Google Play Protect offers to scan the app, let it. Lumi is asleep, so wake him up.</p>
+      </li>
+    </ol>
+    <div class="check" id="check">
+      <div>
+        <h3>Is it the real one?</h3>
+        <p>Did a friend send you the file, or do you want to be sure? Choose the downloaded file here. The page compares it with the one Ryzzz44 published. The file stays on your phone.</p>
+        <label class="pick" id="pick" hidden><input type="file" id="file"><span>Choose the downloaded file</span></label>
+        <p class="verdict" id="verdict" role="status"></p>
+      </div>
+      <details><summary>Check it by hand</summary><p>The SHA-256 fingerprint of PurrPeso <span data-version>1.0</span> is:</p><code data-sha>c4c2e738ad9dbdb5daf65282796320a2e3d9800f272dfd3ea5933c8a0d9097a5</code><button type="button" id="copy" hidden>Copy fingerprint</button></details>
+    </div>
+  </div>
+</section>
+
+<section class="feedback" id="feedback" aria-labelledby="feedback-title" data-feedback hidden>
+  <div class="wrap">
+    <img src="img/lumi-listen.webp" alt="Lumi listens with a paw at his ear" width="668" height="696" loading="lazy">
+    <div>
+      <h2 id="feedback-title">How is it going with Lumi?</h2>
+      <p>PurrPeso is made by one person, so every answer helps decide what comes next. Tap the stars to begin.</p>
+      <div class="stars" id="stars" role="group" aria-label="Your rating"></div>
+      <p>Then a short survey opens in Google Forms:</p>
+      <ul><li>What do you like?</li><li>What is broken or confusing?</li><li>Which feature do you want next?</li><li>Which phone do you use?</li></ul>
+      <p class="fine" id="feedback-note" role="status">It takes about two minutes. Only the maker of PurrPeso sees your answers. Please don't write account numbers or passwords.</p>
+    </div>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <div class="wrap two">
+    <div class="ask"><h2>Questions</h2><img src="img/lumi-padlock.webp" alt="Lumi hugs a golden padlock" width="517" height="607" loading="lazy"></div>
+    <div>
+      <details open><summary>Why does my phone warn me?</summary><p>Android warns about every app that comes from outside the Play Store. Only download PurrPeso from this page, let your phone scan it if it offers to, and <a href="#check">check the file</a> if you got it from somewhere else.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. You need one only for the online backup, the chat with Lumi and the receipt scan. The chat and the scan are for people aged 18 or older.</p></details>
+      <details><summary>How do I get updates?</summary><p>PurrPeso tells you when a new version is ready. Press <b>Update</b> in the app, and Android asks you to confirm. Your records stay.</p></details>
+      <details><summary>Does it connect to my bank or GCash?</summary><p>No. You type the amounts in yourself. PurrPeso can't see or move your real money.</p></details>
+      <details><summary>What if I lose my phone?</summary><p>Turn on the online backup in the app before that happens. Without it, your records are only on your phone, and nobody can bring them back.</p></details>
+      <details><summary>Does this page track me?</summary><p>No. It has no ads, no cookies and no trackers. It only asks GitHub, where the app is stored, which version is the newest.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>No, PurrPeso is only for Android 8 or newer.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="night">
+  <div class="clouds" aria-hidden="true"></div>
+  <div class="land" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Start with what you bought today</h2>
+    <a class="download" data-download href="https://github.com/Ryzzz44/purrpeso/releases/download/v1.0/PurrPeso-1.0.apk">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 5-5m-5 5-5-5M4 20h16"/></svg><span>Download for Android</span>
+    </a>
+    <p class="note" data-note>Free, version <span data-version>1.0</span>, <span data-size>42&nbsp;MB</span></p>
+  </div>
+  <img class="sit" src="img/lumi-wave.webp" alt="Lumi waves" width="638" height="692" loading="lazy">
+  <div class="grass" aria-hidden="true"></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Bank and service names belong to their owners. None of them made, checked or support PurrPeso.</p>
+    <p><a href="https://github.com/Ryzzz44/purrpeso/releases">All versions on GitHub</a></p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" inert>
+  <img src="img/icon.png" alt="" width="44" height="44">
+  <p><b>PurrPeso</b><span>Version <span data-version>1.0</span>, <span data-size>42&nbsp;MB</span></span></p>
+  <a class="download" data-download href="https://github.com/Ryzzz44/purrpeso/releases/download/v1.0/PurrPeso-1.0.apk"><span>Download</span></a>
+</div>
+
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
