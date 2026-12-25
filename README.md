@@ -8,7 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ryzzz44/purrpeso/releases/latest"><img src=".github/readme/download.png" alt="Download for Android" height="68"></a>
+  <a href="https://ryzzz44.github.io/purrpeso/"><img src=".github/readme/download.png" alt="Download for Android" height="68"></a>
+</p>
+
+<p align="center">
+  See the trailer and download the app at <a href="https://ryzzz44.github.io/purrpeso/"><b>ryzzz44.github.io/purrpeso</b></a>
 </p>
 
 <p align="center">
@@ -56,7 +60,7 @@ There is also a money converter that works offline with the last saved rates, a 
 
 ## Install
 
-1. On your Android phone, open the [newest version](https://github.com/Ryzzz44/purrpeso/releases/latest) and tap the file that ends in `.apk`. If your browser asks, choose **Download anyway**.
+1. On your Android phone, open the [download page](https://ryzzz44.github.io/purrpeso/) and tap **Download for Android**. If your browser asks, choose **Download anyway**.
 2. Open the file. The first time, Android asks you to allow apps from your browser. Tap **Settings**, turn on **Allow from this source**, then go back.
 3. Tap **Install**, then **Open**. Lumi is asleep, so wake him up.
 
@@ -103,7 +107,7 @@ No, PurrPeso is only for Android 8 or newer.
 <details>
 <summary><b>Where is the source code?</b></summary>
 <br>
-It isn't public. This repository has the downloads and the description of the app, so the "Source code" files on the releases page hold only this page.
+It isn't public. This repository has the downloads, the website and the description of the app, so the "Source code" files on the releases page hold only this page and the website.
 </details>
 
 <br>
